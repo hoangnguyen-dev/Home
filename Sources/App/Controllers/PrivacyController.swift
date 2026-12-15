@@ -85,4 +85,9 @@ class PrivacyController {
         let context = [String: String]()
         return req.view.render("ludo_privacy", context)
     }
+    // MARK: Fake Call
+    func fakeCallPrivacy(_ req: Request) throws -> EventLoopFuture<View> {
+        let context = [String: String]()
+        return req.view.render("fakecall_privacy", context)
+    }
 }

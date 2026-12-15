@@ -34,4 +34,6 @@ func routes(_ app: Application) throws {
     app.get("random", "privacy", use: controller.randomPrivacy)
     // Dice
     app.get("dice", "privacy", use: controller.dicePrivacy)
+    // Fake Call
+    app.get("fakecall", "privacy", use: controller.fakeCallPrivacy)
 }

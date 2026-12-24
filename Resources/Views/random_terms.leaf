@@ -1,14 +1,33 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-    <meta charset='utf-8'>
-    <meta name='viewport' content='width=device-width'>
-    <title>Terms of Service</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Terms of Service - Random Picker</title>
     <style>
         body {
-            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-            padding: 1em;
+            font-family: -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #1f2937;
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 1.5em 1em;
+        }
+        h2 {
+            margin-top: 0;
+        }
+        h3 {
+            margin-top: 1.5em;
+            margin-bottom: 0.4em;
+        }
+        ul {
+            padding-left: 1.25em;
+        }
+        .updated {
+            margin-top: 2em;
+            color: #6b7280;
+            font-style: italic;
         }
     </style>
 </head>
@@ -16,55 +35,74 @@
 <body>
     <h2>Terms of Service</h2>
     <p>
-        These Terms of Service ("Terms", "Terms of Service") govern your relationship with Random Picker application (the "Service") provided by Hoang Nguyen ("us", "we", or "our").
+        These Terms of Service ("Terms") govern your access to and use of the <strong>Random Picker</strong> application (the "Service") provided by Hoang Nguyen ("we", "us", or "our").
     </p>
     <p>
-        Your access to and use of the Service is conditioned on your acceptance of and compliance with these Terms. These Terms apply to all visitors, users and others who access or use the Service.
-    </p>
-    <p>
-        Each time you access or use the Services, the current version of these Terms will apply. These Terms will always be available on the Site.
-    </p>
-    <p>
-        By accessing or using the Service you agree to be bound by these Terms. If you disagree with any part of the terms, then you may not access the Service.
-    </p>
-    <p><strong>Subscription(when applicable)</strong></p>
-    <p>
-        The Service is billed on an auto-renewing subscription basis ("Subscription(s)") by the Apple App Store to you.
-    </p>
-    <p>
-        If you purchase a subscription to the Software, for which the subscription model is provided (a “Subscription”), you agree to pay the subscription price listed on the purchase page for the subscription period indicated thereon. Your Subscription will renew at the end of the subscription period at the then-current rate unless you cancel the Subscription before the end of the applicable subscription period. Additionally, when you purchase a Subscription, you authorize us to use the payment information we have on file for you to renew the Subscription as described herein. We may, but are not required to, contact you prior to the end of your Subscription to let you know that your Subscription will auto-renew. In case of a transaction failure when trying to charge you for renew of the Subscription, we may retry to fulfill the transaction repeatedly (but not more than 3 (three) times). If you are directed to our third-party payment processor(s), you may be subject to terms and conditions governing use of that third party’s service and that third party’s personal information collection practices. Please review such terms and conditions and privacy policy before using the services.
-    </p>
-    <p>
-        In case of termination of the Subscription to the Software before expiration of the Subscription period  for some reasons provided by the legislation or these Terms, neither the Subscription price, nor its part shall not be refunded.
-    </p>
-    <p>
-        If we are unable to collect payment for the renewed Subscription at the end of the subscription period, you will no longer be able to access the fully functional version of the Software. You will be able to access only Trial Version of the Software with renewed cleaning capacity limits, until you renew your Subscription. If you wish to reactivate your Subscription after access has been terminated, you will be required to pay only new Subscription payment for the reactivation without the necessity to pay the past-due Subscription payment.
-    </p>
-    <p><strong>Refunds</strong></p>
-    <p>
-        Except when required by law, paid Subscription fees are non-refundable.
-    </p>
-    <p><strong>Warranty Disclaimer</strong></p>
-    <p>
-        You expressly agree that the services are available on an “as is” basis, without warranty of any kind, express or implied, and that your use thereof is at your own risk. Without limiting the generality of the foregoing, we disclaim to the maximum extent permitted by law any and all warranties, express or implied, including, without limitation, any (I) warranties of merchantability or fitness for a particular purpose, (ii) warranties against infringement of any third party intellectual property or proprietary rights, (iii) warranties relating to delays, interruptions, errors, or omissions in the services, or any part thereof, (iv) warranties relating to the transmission or delivery of the services, (v) warranties relating to the accuracy or correctness of data, and any other warranties otherwise relating to performance, nonperformance, or other acts or omissions by us. Further, and without limiting the generality of any of the foregoing, there is no warranty that the services will meet your needs or requirements or the needs or requirements of any other person. In addition, you acknowledge and agree that our warranty does not cover telecommunications or internet outages caused by third parties or otherwise outside of our control. The services may be limited by many factors, including inherent risks of the internet.
-    </p>
-    <p><strong>Links to Other Sites</strong></p>
-    <p>
-        This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
-    </p>
-    <p><strong>Changes to This Terms of Service</strong></p>
-    <p>
-        I may update our Terms of Service from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Terms of Service on this page. These changes are effective immediately after they are posted on this page.
-    </p>
-    <p><strong>Contact Us</strong></p>
-    <p>
-        If you have any questions or suggestions about my Terms of Service, do not hesitate to contact me at nvhoang9900@gmail.com.
+        By downloading, accessing, or using the Service, you agree to be bound by these Terms. If you do not agree with any part of these Terms, please do not use the Service.
     </p>
 
-    <p><i>
+    <h3>Use of the Service</h3>
+    <p>
+        Random Picker provides randomized decision-making and entertainment tools (such as Wheel Picker, Cat Race, Random Dice, Flip a Coin, Lucky Arrow, Touch Roulette, and Random Number). All results generated by the app are intended solely for personal, casual, and entertainment purposes. The Service must not be used for unlawful activities, real-money gambling, wagering, or high-stakes decisions where errors or outcomes could cause harm.
+    </p>
 
-Updated September 26, 2025.
-</i></p>
+    <h3>Free and Premium Features</h3>
+    <p>
+        Random Picker is offered on a freemium basis. Free users can use the core features with advertisements and standard limits (for example, up to 100 entries per wheel and up to 50 racers per race). Users who purchase a Premium plan unlock expanded limits (such as up to 1,000 entries per wheel and up to 500 racers per race), additional styles, characters, backgrounds, music and sound effects, and an ad-free experience.
+    </p>
+    <p>
+        We may update, add, or adjust features and limits from time to time to improve the Service.
+    </p>
+
+    <h3>In-App Purchases and Subscriptions</h3>
+    <p>
+        Premium access may be offered as an auto-renewing subscription (monthly or yearly) or as a one-time Lifetime purchase. All purchases are processed directly by the <strong>Apple App Store</strong> (and not by us).
+    </p>
+    <ul>
+        <li><strong>Payment:</strong> Payment is charged to your Apple Account at confirmation of purchase.</li>
+        <li><strong>Auto-Renewal:</strong> Subscriptions automatically renew at the then-current price for the same period unless you cancel at least 24 hours before the end of the current billing period. Your account will be charged for renewal within 24 hours prior to the end of the current period.</li>
+        <li><strong>Managing or Canceling:</strong> You can manage or cancel your subscription at any time in your App Store Account Settings after purchase. Deleting the app does not cancel an active subscription.</li>
+        <li><strong>Expiration:</strong> If a subscription expires or is canceled and is not renewed, Premium features will stop being available at the end of the paid period, and your app will revert to the Free plan with standard limits. Your locally stored content remains on your device.</li>
+        <li><strong>Lifetime Purchase:</strong> A Lifetime purchase is a one-time payment that unlocks Premium features for the life of the app on your Apple Account without recurring charges.</li>
+        <li><strong>Restore Purchases:</strong> You can restore eligible previous purchases using the "Restore purchase" option in the app while signed in to the same Apple Account.</li>
+    </ul>
+
+    <h3>Refunds</h3>
+    <p>
+        Because billing is handled by Apple, all refund requests must be submitted directly through the Apple App Store (for example, via <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener noreferrer">reportaproblem.apple.com</a>). Except where required by applicable law, fees are non-refundable and we do not provide partial refunds or credits for unused subscription periods.
+    </p>
+
+    <h3>Intellectual Property</h3>
+    <p>
+        All rights, title, and interest in and to the Service—including its design, graphics, animations, audio assets, code, and branding—are owned by Hoang Nguyen or licensed to us. You may not copy, modify, reverse engineer, redistribute, or exploit any part of the Service except as permitted by law.
+    </p>
+
+    <h3>Links to Third-Party Services</h3>
+    <p>
+        The Service may contain links to third-party websites or services (such as the App Store, Facebook, or external policy pages). These third-party sites are not operated by us, and we have no control over and assume no responsibility for their content, terms, or privacy practices. We encourage you to review their terms and privacy policies before using them.
+    </p>
+
+    <h3>Warranty Disclaimer</h3>
+    <p>
+        The Service is provided on an "as is" and "as available" basis, without warranties of any kind, express or implied. To the maximum extent permitted by law, we disclaim all warranties, including implied warranties of merchantability, fitness for a particular purpose, non-infringement, uninterrupted availability, or error-free operation. We do not guarantee that the Service will meet your specific requirements or that external networks or platform services (such as Apple or Google services) will be free from outages.
+    </p>
+
+    <h3>Limitation of Liability</h3>
+    <p>
+        To the maximum extent permitted by applicable law, Hoang Nguyen shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of data, arising out of or related to your use of or inability to use the Service.
+    </p>
+
+    <h3>Changes to These Terms</h3>
+    <p>
+        We may update these Terms of Service from time to time. Any changes will be posted on this page with an updated effective date, and will take effect immediately upon posting. Your continued use of the Service after any changes means you accept the updated Terms.
+    </p>
+
+    <h3>Contact Us</h3>
+    <p>
+        If you have any questions or suggestions about these Terms of Service, please contact us at <a href="mailto:nvhoang9900@gmail.com">nvhoang9900@gmail.com</a>.
+    </p>
+
+    <p class="updated">Updated December 24, 2026.</p>
 </body>
 
 </html>

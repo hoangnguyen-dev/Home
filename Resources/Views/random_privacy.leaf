@@ -1,14 +1,33 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-    <meta charset='utf-8'>
-    <meta name='viewport' content='width=device-width'>
-    <title>Privacy Policy</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Privacy Policy - Random Picker</title>
     <style>
         body {
-            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-            padding: 1em;
+            font-family: -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #1f2937;
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 1.5em 1em;
+        }
+        h2 {
+            margin-top: 0;
+        }
+        h3 {
+            margin-top: 1.5em;
+            margin-bottom: 0.4em;
+        }
+        ul {
+            padding-left: 1.25em;
+        }
+        .updated {
+            margin-top: 2em;
+            color: #6b7280;
+            font-style: italic;
         }
     </style>
 </head>
@@ -16,85 +35,87 @@
 <body>
     <h2>Privacy Policy</h2>
     <p>
-        Hoang Nguyen built the Random Picker app as a Freemium app. This SERVICE is provided by Hoang Nguyen at no cost and is intended for use as is.
+        Hoang Nguyen built the <strong>Random Picker</strong> app as a freemium application (the "Service"). This Privacy Policy explains how information is handled when you use the Service.
     </p>
     <p>
-        This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
+        By using the Service, you agree to the collection and use of information as described in this Privacy Policy. Terms not otherwise defined here have the same meanings as in our <a href="https://hoangnguyenhome.herokuapp.com/random/terms" target="_blank" rel="noopener noreferrer">Terms of Service</a>.
+    </p>
+
+    <h3>Information Stored Locally on Your Device</h3>
+    <p>
+        Random Picker does <strong>not</strong> require you to create an account or sign in. The content you create in the app—such as wheels, entries, results, races, and preferences—is stored locally on your device and is not uploaded to our servers.
+    </p>
+
+    <h3>Information You Choose to Send Us</h3>
+    <p>
+        If you use the <strong>Help &amp; Feedback</strong> feature in the app, your email app will open a draft message addressed to us that includes your message along with basic diagnostic details (device model, iOS version, app version, and locale). Nothing is sent automatically—you control whether to edit or send the email. We use that information solely to respond to your request and improve the app.
+    </p>
+
+    <h3>Usage Statistics and Third-Party Services</h3>
+    <p>
+        We use anonymous aggregate counters in Cloud Firestore to count total feature interactions across all users (such as total wheel spins, races started, dice rolls, coin flips, touch roulette plays, arrow spins, and random number plays). These counters do not include your name, email address, or custom entries.
     </p>
     <p>
-        If you choose to use my Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing and improving the Service. I will not use or share your information with anyone except as described in this Privacy Policy.
-    </p>
-    <p>
-        The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible at Random Picker unless otherwise defined in this Privacy Policy.
-    </p>
-    <p><strong>Information Collection and Use</strong></p>
-    <p>
-        For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information. The information that I request will be retained on your device and is not collected by me in any way.
-    </p>
-    <p>
-        The app does use third party services that may collect information used to identify you.
-    </p>
-    <div>
-        <p>
-            Link to privacy policy of third party service providers used by the app
-        </p>
-        <ul>
-            <!---->
-            <li><a href="https://support.google.com/admob/answer/6128543?hl=en" target="_blank">AdMob</a></li>
-            <li><a href="https://firebase.google.com/policies/analytics" target="_blank">Firebase Analytics</a></li>
-            <!---->
-            <!---->
-            <!---->
-            <!---->
-            <!---->
-            <!---->
-            <!---->
-            <!---->
-        </ul>
-    </div>
-    <p><strong>Log Data</strong></p>
-    <p>
-        I want to inform you that whenever you use my Service, in a case of an error in the app I collect data and information (through third party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing my Service, the time and date of your use of the Service, and other statistics.
-    </p>
-    <p><strong>Cookies</strong></p>
-    <p>
-        Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory.
-    </p>
-    <p>
-        This Service does not use these “cookies” explicitly. However, the app may use third party code and libraries that use “cookies” to collect information and improve their services. You have the option to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
-    </p>
-    <p><strong>Service Providers</strong></p>
-    <p>
-        I may employ third-party companies and individuals due to the following reasons:
+        The app also integrates third-party SDKs and services that may collect device identifiers, usage data, ad interaction data, and crash diagnostics in accordance with their own privacy policies:
     </p>
     <ul>
-        <li>To facilitate our Service;</li>
-        <li>To provide the Service on our behalf;</li>
-        <li>To perform Service-related services; or</li>
-        <li>To assist us in analyzing how our Service is used.</li>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+        <li><a href="https://support.google.com/admob/answer/6128543?hl=en" target="_blank" rel="noopener noreferrer">Google AdMob</a> (advertising for Free users)</li>
+        <li><a href="https://developers.google.com/admob/ios/privacy" target="_blank" rel="noopener noreferrer">Google User Messaging Platform (UMP)</a> (privacy &amp; consent management)</li>
+        <li><a href="https://firebase.google.com/policies/analytics" target="_blank" rel="noopener noreferrer">Firebase Analytics</a> (usage analytics)</li>
+        <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Crashlytics &amp; Cloud Firestore</a> (crash reporting &amp; aggregate usage counters)</li>
+        <li><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple App Store / StoreKit</a> (in-app purchases and subscriptions; we never receive your payment card details)</li>
     </ul>
+
+    <h3>Log Data and Diagnostics</h3>
     <p>
-        I want to inform users of this Service that these third parties have access to your Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.
+        When the app encounters an error or crash, third-party diagnostic services (such as Firebase Crashlytics) may collect technical Log Data, which can include your device model, operating system version, app configuration, time and date of the error, crash stack traces, and related statistics. This information is used solely to diagnose bugs and improve app stability.
     </p>
-    <p><strong>Security</strong></p>
+
+    <h3>Advertising and Consent Choices</h3>
     <p>
-        I value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and I cannot guarantee its absolute security.
+        Free users may see advertisements served by Google AdMob. Where required by law (such as in the EEA, UK, or Switzerland), the app uses Google's User Messaging Platform (UMP) to request and manage your advertising consent preferences.
     </p>
-    <p><strong>Links to Other Sites</strong></p>
     <p>
-        This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+        You can also manage ad personalization and tracking preferences through your device settings, or remove advertisements by upgrading to Premium.
     </p>
-    <p><strong>Changes to This Privacy Policy</strong></p>
+
+    <h3>Cookies and Similar Technologies</h3>
     <p>
-        I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately after they are posted on this page.
+        The Service itself does not directly use browser cookies. However, third-party SDKs (such as Google AdMob and Firebase) may use similar identifiers or local storage technologies to deliver ads, measure performance, and analyze usage.
     </p>
-    <p><strong>Contact Us</strong></p>
+
+    <h3>Data Retention and Deletion</h3>
     <p>
-        If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at nvhoang9900@gmail.com.
+        Your app data (wheels, entries, results, and settings) remains on your device until you delete it within the app or uninstall the app. If you have contacted us by email with feedback, you may request that we delete that email correspondence by contacting us at the address below.
     </p>
-    <p><i>
-    Updated September 26, 2025.
-    </i></p>
+
+    <h3>Security</h3>
+    <p>
+        We value your trust and strive to use commercially acceptable practices and trusted platform services to protect information processed through the Service. However, no method of electronic transmission or storage is 100% secure, and we cannot guarantee absolute security.
+    </p>
+
+    <h3>Children's Privacy</h3>
+    <p>
+        The Service is not directed to children under the age of 13 (or the minimum age required by applicable law in your region). We do not knowingly collect personally identifiable information from children. If you believe a child has provided us with personal information, please contact us so we can take appropriate action.
+    </p>
+
+    <h3>Links to Other Sites</h3>
+    <p>
+        The Service may contain links to external sites (such as the App Store, Facebook, or third-party policy pages). We do not operate these external sites and are not responsible for their content, privacy policies, or practices. Please review their privacy policies directly.
+    </p>
+
+    <h3>Changes to This Privacy Policy</h3>
+    <p>
+        We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated effective date and will take effect immediately upon posting. We encourage you to review this page periodically.
+    </p>
+
+    <h3>Contact Us</h3>
+    <p>
+        If you have any questions or suggestions about this Privacy Policy, please contact us at <a href="mailto:nvhoang9900@gmail.com">nvhoang9900@gmail.com</a>.
+    </p>
+
+    <p class="updated">Updated December 24, 2026.</p>
 </body>
 
 </html>
